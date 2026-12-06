@@ -1,3 +1,7 @@
+<div align="center"><!-- Animated header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Product%20Review%20Intelligence&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turn%20customer%20reviews%20into%20clear%20product%20insights&descAlignY=60&descSize=14" alt="Animated project header" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Understand+what+customers+really+think.;Find+common+complaints+and+product+strengths.;Ask+questions+about+reviews+with+RAG.;Get+clear+insights+from+large+CSV+files." alt="Typing animation" />
+
+
 # AI-Powered Product Review Analytics & Intelligent Insights System
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
