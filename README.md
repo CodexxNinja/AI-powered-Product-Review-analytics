@@ -1,132 +1,141 @@
-<div align="center"><!-- Animated header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Product%20Review%20Intelligence&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turn%20customer%20reviews%20into%20clear%20product%20insights&descAlignY=60&descSize=14" alt="Animated project header" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Understand+what+customers+really+think.;Find+common+complaints+and+product+strengths.;Ask+questions+about+reviews+with+RAG.;Get+clear+insights+from+large+CSV+files." alt="Typing animation" />
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&text=REVIEW%20INTELLIGENCE&fontSize=42&fontColor=ffffff&color=0:090979,50:2457C5,100:00D4FF&stroke=00D4FF&strokeWidth=1&animation=twinkling&desc=AI-powered%20Product%20Review%20Analytics&descAlignY=70&descSize=17" /><a href="#">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=850&height=55&lines=Turn+thousands+of+reviews+into+clear+insights.;Discover+what+customers+love+and+what+needs+work.;Ask+questions.+Find+evidence.+Make+better+decisions.;NLP+%7C+Machine+Learning+%7C+RAG+%7C+Generative+AI" alt="Animated project tagline" />
+</a>
+<img src="https://img.shields.io/badge/PROJECT-AI%20%26%20NLP-111827?style=for-the-badge&labelColor=111827&color=2457C5" />
+<img src="https://img.shields.io/badge/BACKEND-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/ML-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/GENAI-RAG%20%2B%20LLM-7C3AED?style=for-the-badge" />
 
 
+A complete review analytics platform that helps turn customer feedback into useful product decisions.
 
+<a href="#-overview">Overview</a> •
+<a href="#-features">Features</a> •
+<a href="#-how-it-works">How it works</a> •
+<a href="#-technology">Technology</a> •
+<a href="#-setup">Setup</a>
+</div>✦ Overview
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&lines=One+dashboard.+Eight+powerful+analysis+areas.;From+raw+CSV+files+to+evidence-based+insights." alt="Animated overview" />
+</div>Online stores receive thousands of product reviews. Reading them one by one takes time. Star ratings show whether a customer is happy, but they do not always explain why.
 
-
-
-An AI-powered system that reads product reviews, finds useful patterns, and explains what customers like or dislike.
-</div>✨ What is this project?
-Online stores receive thousands of customer reviews. Reading every review takes time, and a simple star rating does not explain the exact reason behind a customer's opinion.
-
-This project helps solve that problem.
-
-Upload a product review CSV file and the system can:
-- Identify whether reviews are Positive, Negative, or Neutral.
-- Find which product features customers like or dislike.
-- Detect common complaints and important issues.
-- Create a simple AI-generated report from review data.
-- Answer questions using the uploaded reviews as evidence.
-- Compare different machine learning models and AI prompts.
-In simple words: it turns a large list of reviews into information that a product team can understand and use.
-🚀 Main Features
+Review Intelligence analyzes customer reviews and helps answer questions like:
+- What do customers like about this product?
+- What problems are they reporting?
+- Are battery, price, delivery, or quality getting negative feedback?
+- Which complaints appear again and again?
+- What do the actual reviews say about a particular question?
+Upload a CSV file and explore the results through an interactive eight-section dashboard.
+✨ Features
 <table>
 <tr>
-<td width="50%">📂 1. Upload Review Data
-- Upload your own CSV file.
-- Automatically find common review columns.
-- Choose columns manually when needed.
-- Remove duplicate and empty reviews.
+<td width="50%" valign="top"><h3>📥 Smart CSV Upload</h3>Upload review datasets, detect columns automatically, map columns manually, remove duplicates, and check the cleaning history.
 </td>
-<td width="50%">😊 2. Sentiment Analysis
-- Classify reviews as Positive, Negative, or Neutral.
-- Compare multiple analysis methods.
-- View sentiment charts and trends.
-- Inspect the result for one review.
+<td width="50%" valign="top"><h3>😊 Sentiment Analysis</h3>
+Classify feedback as Positive, Negative, or Neutral. Compare analysis methods and explore sentiment charts and trends.
 </td>
 </tr>
 <tr>
-<td width="50%">🔍 3. Aspect Analysis
-- Check feedback about product quality, price, battery, design, and more.
-- Find positive and negative comments for each feature.
-- View smaller details such as camera, display, and heating.
+<td width="50%" valign="top"><h3>🔎 Aspect-Based Analysis</h3>
+Understand opinions about individual features such as product quality, price, battery, design, performance, delivery, and packaging.
 </td>
-<td width="50%">⚠️ 4. Complaint Detection
-- Find repeated customer complaints.
-- Give issues a priority level.
-- Discover common topics using NMF.
-- View complaint patterns over time.
+<td width="50%" valign="top"><h3>⚠️ Complaint Detection</h3>
+Find repeated complaints, identify important issues, extract key phrases, and group reviews into topics.
 </td>
 </tr>
 <tr>
-<td width="50%">🧠 5. AI Insights
-- Create a report with seven clear sections.
-- Show product strengths and weak points.
-- Suggest areas that may need improvement.
-- Use review evidence instead of making unsupported claims.
+<td width="50%" valign="top"><h3>🧠 AI Executive Report</h3>
+Generate a structured seven-part report covering customer satisfaction, product strengths, common issues, and possible improvements.
 </td>
-<td width="50%">💬 6. Ask Your Reviews (RAG)
-- Ask questions in normal language.
-- Search for useful reviews with hybrid retrieval.
-- Show the review evidence behind an answer.
-- Reduce unsupported answers with a relevance check.
+<td width="50%" valign="top"><h3>💬 Ask Your Reviews — RAG</h3>
+Ask questions in everyday language. The system searches relevant reviews and displays evidence used to prepare the answer.
 </td>
 </tr>
 <tr>
-<td width="50%">📊 7. Model Evaluation
-- Compare sentiment models.
-- View accuracy, precision, recall, and F1-score.
-- Check confusion matrices and prediction time.
-- Avoid reporting made-up scores when labels are missing.
+<td width="50%" valign="top"><h3>📊 Model Evaluation</h3>
+Compare models using accuracy, precision, recall, F1-score, confusion matrices, and prediction time.
 </td>
-<td width="50%">🧪 8. Prompt Experiments
-- Compare five prompt strategies.
-- Score AI answers using six quality checks.
-- Review citation and consistency checks.
-- Keep a history of experiments.
+<td width="50%" valign="top"><h3>🧪 Prompt Experiment Lab</h3>
+Compare five prompt strategies and check AI answers for relevance, factual consistency, evidence, completeness, and quality.
 </td>
 </tr>
-</table>🖥️ Dashboard Pages
-The web app has eight main sections:
-Page	What it shows
-Overview	Main statistics, review samples, and data checks
-Sentiment Analysis	Sentiment charts, trends, and review predictions
-Aspect Analysis	Customer opinions about product features
-Customer Complaints	Common issues, topics, and priority levels
-AI Insights	A structured report based on review evidence
-Ask Your Reviews	A chatbot that answers questions about reviews
-Model Evaluation	Model scores, confusion matrices, and latency
-Prompt Experiments	Comparison of different AI prompt styles
+</table>🖥️ Dashboard
+The application has eight sections, each designed for a different part of review analysis.
+Dashboard section	What you can explore
+Overview	Total reviews, average rating, sentiment summary, and data preview
+Sentiment Analysis	Sentiment distribution, monthly trends, and individual review predictions
+Aspect Analysis	Positive and negative feedback for product features
+Customer Complaints	Common complaints, priority scores, and discovered topics
+AI Insights	Seven-section executive report with supporting review evidence
+Ask Your Reviews	Chat with your review dataset using RAG
+Model Evaluation	Model comparison, metrics, and confusion matrices
+Prompt Experiments	Side-by-side prompt comparison and experiment history
 
 
-Tip: Add your own dashboard screenshots in outputs/screenshots/ and show them here when available.
-
-⚙️ How it works
-```mermaid
+<div align="center">Add your real dashboard screenshots here
+</div>
+Create a folder named outputs/screenshots/ and add screenshots when available. Then display them like this:
+![Dashboard Overview](outputs/screenshots/overview.png)
+![Sentiment Analysis](outputs/screenshots/sentiment.png)
+![Ask Your Reviews](outputs/screenshots/rag-chatbot.png)
+⚡ How It Works
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=UPLOAD+%E2%86%92+CLEAN+%E2%86%92+ANALYZE+%E2%86%92+UNDERSTAND;REVIEWS+BECOME+ACTIONABLE+INSIGHTS" alt="Animated workflow" />
+</div>```mermaid
 flowchart TD
-    A[Upload review CSV] --> B[Clean and prepare reviews]
-    B --> C[Analyze sentiment]
-    B --> D[Find product aspects]
-    B --> E[Find complaints and topics]
-    C --> F[Dashboard and reports]
+    A["📂 Upload CSV Reviews"] --> B["🧹 Clean & Prepare Data"]
+    B --> C["😊 Sentiment Analysis"]
+    B --> D["🔎 Aspect Analysis"]
+    B --> E["⚠️ Complaint & Topic Detection"]
+    C --> F["📊 Analytics Dashboard"]
     D --> F
     E --> F
-    B --> G[Create review embeddings]
-    G --> H[Search relevant reviews]
-    H --> I[RAG question and answer]
-    F --> J[Model and prompt evaluation]
+    B --> G["🔢 Generate Text Embeddings"]
+    G --> H["🔍 Search Relevant Reviews"]
+    H --> I["💬 RAG Answer with Evidence"]
+    F --> J["🧪 Model & Prompt Evaluation"]
 ```
-A few technologies explained simply
-- NLP: Helps the computer understand written customer reviews.
-- Sentiment Analysis: Finds whether a review sounds positive, negative, or neutral.
-- ABSA: Checks the opinion about a specific feature, such as battery or camera.
-- NMF: Groups words and reviews to discover common topics.
-- Embeddings: Convert text into number-based representations so similar reviews can be found.
-- RAG: Searches for relevant reviews first, then uses that evidence to prepare an answer.
-- LLM: A language model that can write summaries and natural-language answers.
-🧰 Tech Stack
-Area	Tools
-Programming	Python 3.10+
+The main AI concepts — in easy words
+Concept	Simple explanation
+NLP	Helps a computer work with human language.
+Sentiment Analysis	Detects whether a review is positive, negative, or neutral.
+ABSA	Finds the opinion about a particular product feature.
+TF-IDF	Gives importance to useful words in a collection of text.
+NMF	Finds groups of related words to discover common topics.
+Embeddings	Convert text into numbers so similar meanings can be compared.
+RAG	Searches the reviews first and uses the matching evidence to answer a question.
+LLM	An AI model that can understand and generate natural-language text.
+
+
+🧩 RAG — Ask Your Reviews
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1300&color=34D399&center=true&vCenter=true&width=700&lines=Ask+your+dataset%3A+%22What+are+the+main+battery+issues%3F%22;Get+an+answer+with+matching+review+evidence." alt="Animated RAG example" />
+</div>The chatbot does more than generate a general answer.
+1. Reviews are split into smaller text sections.
+2. An embedding model converts them into numerical representations.
+3. The search system finds reviews related to the question.
+4. Dense and keyword-based search results are combined.
+5. A relevance check helps avoid answering when useful evidence is missing.
+6. The AI provider or local fallback prepares an answer using the retrieved reviews.
+The dashboard separates Retrieved Evidence from Generated Interpretation, so users can inspect the reviews behind an answer.
+🛠️ Technology
+<div align="center">Built with
+<img src="https://skillicons.dev/icons?i=python,fastapi,html,css,js,sklearn,pytorch&perline=7" alt="Technology icons" />
+<img src="https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/FAISS-Vector%20Search-00A98F?style=flat-square" />
+<img src="https://img.shields.io/badge/Google%20Gemini-LLM-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-Local%20LLM-111111?style=flat-square" /></div>Area	Tools used
+Language	Python 3.10+
 Backend	FastAPI, Uvicorn
 Frontend	HTML5, CSS3, Vanilla JavaScript
-Data handling	Pandas, NumPy
+Data processing	Pandas, NumPy, Joblib
 Machine Learning	Scikit-learn
 NLP	NLTK, VADER, TF-IDF, NMF
-Text embeddings	PyTorch, Hugging Face Transformers, all-MiniLM-L6-v2
-Vector search	FAISS (optional), NumPy
+Deep learning and embeddings	PyTorch, Hugging Face Transformers, all-MiniLM-L6-v2
+Vector search	FAISS (optional), NumPy cosine similarity
 Generative AI	Gemini, Groq, OpenAI-compatible APIs, Ollama
-Charts	SVG, CSS, Matplotlib, Seaborn
 Testing	Pytest, FastAPI TestClient
 
 
@@ -168,40 +177,45 @@ NLP project/
 ├── requirements.txt
 ├── .env.example
 └── README.md
-▶️ Run the Project Locally
-1. Get the project
+🚀 Setup & Run
+1. Clone the repository
 git clone https://github.com/<YOUR-USERNAME>/<YOUR-REPOSITORY>.git
 cd "NLP project"
-Replace the GitHub link with your repository link.
+Replace the URL with your actual GitHub repository link.
 2. Create a virtual environment
 python -m venv .venv
-Activate it on Windows:
+Windows:
 .venv\Scripts\activate
-On macOS or Linux:
+macOS / Linux:
 source .venv/bin/activate
-3. Install the required packages
+3. Install dependencies
 pip install -r requirements.txt
 4. Start the application
 python app/main.py
-Or use Uvicorn:
+Or:
 uvicorn app.main:app --reload
-5. Open the app
-- Dashboard: http://127.0.0.1:8000
-- API documentation: http://127.0.0.1:8000/docs
-🔑 Optional AI API Setup
-The project can run without an external AI API key. Local NLP and fallback features are available.
+5. Open the dashboard
+<div align="center">Service	Address
+Web dashboard	http://127.0.0.1:8000
+API documentation	http://127.0.0.1:8000/docs
+
+
+</div>🔐 Optional AI Configuration
+External API keys are optional. Without them, the project can use its local NLP models and fallback methods.
 
 To use an external AI provider:
-1. Copy .env.example and name the copy .env.
-2. Add the API key for the provider you want to use.
-3. Set the provider in your environment configuration.
-Example:
+1. Copy .env.example to .env.
+2. Add your provider settings and API key.
+3. Save the file and start the application.
+Example configuration:
 LLM_PROVIDER=gemini
 GEMINI_API_KEY=your_api_key_here
-Supported options include Gemini, Groq, OpenAI-compatible APIs, and local Ollama. Keep your real .env file private and never upload API keys to GitHub.
-📈 Model Evaluation
-The saved multi-domain model report records these results on a held-out test set of 29,904 reviews:
-Metric	Result
+Supported providers include Gemini, Groq, OpenAI-compatible APIs, and local Ollama.
+
+Important: Never upload your real .env file or API keys to GitHub.
+📈 Model Results
+The saved multi-domain evaluation report records the following results on a held-out test set of 29,904 reviews:
+<div align="center">Metric	Recorded result
 Accuracy	76.69%
 Macro Precision	0.7350
 Macro Recall	0.7389
@@ -211,30 +225,25 @@ Neutral F1-score	0.5338
 Positive F1-score	0.8610
 
 
-These are results from the recorded held-out evaluation, not a guarantee that every newly uploaded dataset will get the same scores.
+</div>These are results from the project's recorded test report. Results on a new uploaded dataset may be different.
 🧪 Run Tests
 python -m pytest -v
 Optional API verification:
 python -u -m src.api_verification
-⚠️ Current Limitations
-- Star ratings do not always match the real meaning of a review.
-- Basic text models may miss sarcasm and complex sentences.
-- Aspect detection uses known words and rules, so it may miss some indirect comments.
-- External AI features need a valid API key or a running local Ollama service.
+Optional model training and audit pipeline:
+python src/run_pipeline.py
+⚠️ Limitations
+- A star rating may not fully match the meaning of a written review.
+- Basic text models can struggle with sarcasm and complex sentences.
+- Aspect detection may miss feedback that does not use known keywords.
+- External AI features need an API key or a running Ollama service.
 - The interactive RAG index has a default limit of 1,500 reviews to keep CPU usage manageable.
-🔮 Future Improvements
-- Fine-tune a smaller transformer model to improve sentiment predictions.
+🔭 Future Improvements
+- Fine-tune a smaller transformer model for better sentiment results.
 - Add a persistent vector database for saved review collections.
-- Build stronger human-checked test data for aspect analysis and RAG answers.
+- Create human-checked datasets for better evaluation.
 - Add Docker support for easier setup and deployment.
-- Add product-to-product comparison across multiple review datasets.
-🌟 Why this project?
-This project brings together Machine Learning, NLP, Generative AI, RAG, model evaluation, and a complete web dashboard in one practical application.
+- Compare multiple products using separate review datasets.
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2400&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&height=45&lines=THANKS+FOR+VISITING+THIS+PROJECT!;TURN+CUSTOMER+FEEDBACK+INTO+SMARTER+INSIGHTS." alt="Animated closing message" />Built with Python, NLP, Machine Learning and Generative AI.
 
-Instead of only predicting a review's sentiment, it also tries to explain:
-- What do customers like?
-- What problems do they report?
-- Which product features need attention?
-- What do the actual reviews say about a question?
-<div align="center">Thanks for visiting!
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=36BCF7&center=true&vCenter=true&width=500&lines=Made+to+turn+feedback+into+better+insights.;Keep+learning.+Keep+building." alt="Closing typing animation" /><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" alt="Animated footer" /></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:090979,50:2457C5,100:00D4FF&animation=twinkling" width="100%" alt="Animated
