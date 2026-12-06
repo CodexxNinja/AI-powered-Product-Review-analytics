@@ -1,3 +1,4 @@
+# Master execution script orchestrating the end-to-end data audit, preprocessing, training, and evaluation pipeline.
 import sys
 import os
 import argparse

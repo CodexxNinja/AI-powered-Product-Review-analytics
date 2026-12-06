@@ -10,6 +10,7 @@ __pycache__/
 venv/
 ENV/
 env/
+.env
 
 # IDE & System files
 .vscode/
@@ -17,6 +18,12 @@ env/
 .DS_Store
 Thumbs.db
 .kilo/
+.pytest_cache/
+
+# Generated runtime artifacts
+outputs/vector_store/
+outputs/experiments/
+*.log
 
 #txt
 NLP_CONCEPTS_TO_KNOW.txt

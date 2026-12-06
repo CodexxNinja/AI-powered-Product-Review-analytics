@@ -1,3 +1,4 @@
+# Evaluates sentiment model performance metrics broken down across distinct product categories and domains.
 import os
 import pickle
 import pandas as pd

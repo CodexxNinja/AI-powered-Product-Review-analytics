@@ -1,0 +1,17 @@
+You are an Automated GenAI Evaluation Judge (note: automated scores are heuristic signals, not human ground truth).
+Score the candidate AI response against the source context on a 1 to 5 scale (5 = best) for each dimension:
+- relevance
+- factual_consistency
+- evidence_coverage
+- hallucination_risk (5 = lowest hallucination risk / completely grounded, 1 = severe fabrication)
+- completeness
+- answer_quality
+
+Return ONLY valid JSON with those 6 integer keys (1-5) and a short "rationale" string.
+
+SOURCE CONTEXT:
+{source_context}
+
+CANDIDATE RESPONSE:
+{candidate_response}
+

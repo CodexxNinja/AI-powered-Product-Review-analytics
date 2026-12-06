@@ -1,3 +1,4 @@
+# Configures and builds TF-IDF vectorizers to convert preprocessed review text into numerical feature matrices.
 """
 Feature Extraction Module for Product Feedback Analysis
 
@@ -10,11 +11,12 @@ import joblib
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 
-def build_tfidf_vectorizer(max_features: int = 10000, ngram_range: tuple = (1, 2)) -> TfidfVectorizer:
+def build_tfidf_vectorizer(max_features: int = 50000, ngram_range: tuple = (1, 3)) -> TfidfVectorizer:
     """
     Creates and configures a TF-IDF Vectorizer instance.
     - max_features: caps vocabulary size to top features
-    - ngram_range: includes unigrams and bigrams (e.g. 'great', 'great quality')
+    - ngram_range: includes unigrams, bigrams, and trigrams (1, 3) for enhanced contextual understanding
+      (captures phrases such as 'not good at', 'waste of money', 'value for money', 'hurts the gums')
     - min_df: minimum document frequency (set to 1 to retain rare negative/neutral terms)
     """
     vectorizer = TfidfVectorizer(

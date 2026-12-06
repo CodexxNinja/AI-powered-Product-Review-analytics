@@ -1,3 +1,4 @@
+# Trains and compares Logistic Regression sentiment models across different text representation strategies.
 import os
 import pickle
 import time
@@ -31,7 +32,8 @@ def run_model_training_experiments(df_train, df_val):
         {"name": "Exp 2: Option A (Body Only), Unigram+Bigram (1,2), LogisticRegression(balanced)", "text_col": "text_A", "ngram": (1,2), "class_weight": "balanced"},
         {"name": "Exp 3: Option B (Title+Body), Unigram (1,1), LogisticRegression(balanced)", "text_col": "text_B", "ngram": (1,1), "class_weight": "balanced"},
         {"name": "Exp 4: Option B (Title+Body), Unigram+Bigram (1,2), LogisticRegression(balanced)", "text_col": "text_B", "ngram": (1,2), "class_weight": "balanced"},
-        {"name": "Exp 5: Option B (Title+Body), Unigram+Bigram (1,2), LogisticRegression(None)", "text_col": "text_B", "ngram": (1,2), "class_weight": None}
+        {"name": "Exp 5: Option B (Title+Body), Unigram+Bigram+Trigram (1,3), LogisticRegression(balanced)", "text_col": "text_B", "ngram": (1,3), "class_weight": "balanced"},
+        {"name": "Exp 6: Option B (Title+Body), Unigram+Bigram+Trigram (1,3), LogisticRegression(None)", "text_col": "text_B", "ngram": (1,3), "class_weight": None}
     ]
 
     results = []

@@ -1,0 +1,24 @@
+Analyze the provided product review dataset and generate a structured report using ONLY these exact markdown headings:
+
+### Overall Summary
+### Positive Feedback
+### Negative Feedback
+### Frequently Mentioned Issues
+### Product Strengths
+### Suggested Improvements
+### Overall Customer Satisfaction
+
+Rules:
+- Use only the statistics and review excerpts provided below.
+- Do not invent customer feedback or unsupported claims.
+- If the sample size is small, explicitly note that evidence is limited.
+
+STATISTICAL SUMMARY:
+{metrics_context}
+
+ASPECT & COMPLAINT SIGNALS:
+{signals_context}
+
+REPRESENTATIVE REVIEW EVIDENCE:
+{reviews_context}
+

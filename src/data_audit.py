@@ -1,3 +1,4 @@
+# Audits dataset health, schema integrity, class balance, missing values, and duplicate records.
 import os
 import json
 import pandas as pd

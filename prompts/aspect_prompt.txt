@@ -1,0 +1,9 @@
+Extract product aspects and their expressed sentiment from the customer review below.
+Use these aspect categories where applicable: Product quality, Price/value, Battery, Design, Performance, Delivery, Customer service, Durability, Connectivity, Packaging.
+
+Return ONLY valid JSON as a list of objects with keys:
+"aspect", "sub_aspect", "sentiment" ("Positive"|"Negative"|"Neutral"), "evidence".
+
+Review:
+{review_text}
+

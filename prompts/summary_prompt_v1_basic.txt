@@ -1,0 +1,8 @@
+Summarize the following customer product reviews concisely based only on the provided data.
+
+DATA CONTEXT:
+{metrics_context}
+
+REVIEW SAMPLES:
+{reviews_context}
+

@@ -1,3 +1,4 @@
+# Performs leakage-safe stratified group splitting across review datasets into train, validation, and test sets.
 import os
 import pandas as pd
 import numpy as np

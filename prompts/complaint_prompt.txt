@@ -1,0 +1,8 @@
+Analyze the following negative/critical customer reviews and group recurring complaints.
+Return ONLY valid JSON as a list of objects with keys:
+"complaint", "category", "frequency_estimate", "severity" ("High"|"Medium"|"Low"), "evidence_summary".
+Do not invent complaints not present in the reviews.
+
+Reviews:
+{reviews_block}
+

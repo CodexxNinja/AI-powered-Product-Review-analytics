@@ -1,3 +1,4 @@
+# Validates whether user-submitted input text belongs to the e-commerce product feedback domain.
 """
 Domain Validation Module for Product Feedback Analysis
 

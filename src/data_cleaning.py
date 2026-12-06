@@ -1,3 +1,4 @@
+# Cleans review data, resolves missing fields, normalizes text, and eliminates exact and near duplicates.
 import os
 import pandas as pd
 import numpy as np
@@ -19,11 +20,12 @@ def analyze_and_clean_data(input_path="train.csv", output_path="data/cleaned_mul
     # Derived sentiment mapping
     df['sentiment'] = df['stars'].apply(map_sentiment)
 
-    # 1. Title NaNs & Whitespace handling
-    missing_titles_count = df['review_title'].isnull().sum()
-    df['review_title'] = df['review_title'].fillna('')
-    df['review_title'] = df['review_title'].astype(str).str.strip()
-    df['review_body'] = df['review_body'].astype(str).str.strip()
+    # 1. Title & Body NaNs & Whitespace handling
+    missing_titles_count = int(df['review_title'].isnull().sum())
+    missing_bodies_count = int(df['review_body'].isnull().sum())
+    df['review_title'] = df['review_title'].fillna('').astype(str).str.strip()
+    df['review_body'] = df['review_body'].fillna('').astype(str).str.strip()
+    df = df[df['review_body'] != ''].copy()
 
     # 2. Detailed Duplicate Text Analysis
     dup_mask = df['review_body'].duplicated(keep=False)
