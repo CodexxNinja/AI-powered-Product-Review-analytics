@@ -1,5 +1,10 @@
-<div align="center"><!-- Animated header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Product%20Review%20Intelligence&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turn%20customer%20reviews%20into%20clear%20product%20insights&descAlignY=60&descSize=14" alt="Animated project header" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Understand+what+customers+really+think.;Find+common+complaints+and+product+strengths.;Ask+questions+about+reviews+with+RAG.;Get+clear+insights+from+large+CSV+files." alt="Typing animation" />
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&text=REVIEW%20INTELLIGENCE&fontSize=42&fontColor=ffffff&color=0:090979,50:2457C5,100:00D4FF&stroke=00D4FF&strokeWidth=1&animation=twinkling&desc=AI-powered%20Product%20Review%20Analytics&descAlignY=70&descSize=17" /><a href="#">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=850&height=55&lines=Turn+thousands+of+reviews+into+clear+insights.;Discover+what+customers+love+and+what+needs+work.;Ask+questions.+Find+evidence.+Make+better+decisions.;NLP+%7C+Machine+Learning+%7C+RAG+%7C+Generative+AI" alt="Animated project tagline" />
+</a>
+<img src="https://img.shields.io/badge/PROJECT-AI%20%26%20NLP-111827?style=for-the-badge&labelColor=111827&color=2457C5" />
+<img src="https://img.shields.io/badge/BACKEND-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/ML-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/GENAI-RAG%20%2B%20LLM-7C3AED?style=for-the-badge" />
 
 
 # AI-Powered Product Review Analytics & Intelligent Insights System
